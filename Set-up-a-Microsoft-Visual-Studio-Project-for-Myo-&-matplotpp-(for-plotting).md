@@ -131,4 +131,5 @@ For Graphics.cpp, here is a very rough example that you can make your changes up
 ## Reference
 
 Official site: https://code.google.com/p/matplotpp/
+
 Documentation for matplotpp.h https://code.google.com/p/matplotpp/source/browse/matplotpp.h?r=5bdd61701f34ba3444ed0d2456eca79f17077c96
