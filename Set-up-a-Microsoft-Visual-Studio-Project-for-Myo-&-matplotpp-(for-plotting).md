@@ -4,16 +4,26 @@ It took me a while to figure out how to configure these two things and use them 
 
 ## Project Configuration
 
-* Make sure that your project is targeting x86 (Win32) platform instead of x64 platform.
+1. Make sure that your project is targeting x86 (Win32) platform instead of x64 platform.
   * Go to `BUILD` > `Configuration Manager`:
       * Select Win32 under the drop down menu in the Platform column
 
-* Make sure that you are using the myo32.lib instead of myo64.lib
+2. Make sure that you are using the myo32.lib instead of myo64.lib
    * Assuming that you have correctly configured the path to the lib files (Which should be done by setting Additional Library Directories in Linker > General
         * **Note** : You can use **$(SolutionDir)** to make relative path!
    * Go to Linker > Input, and in `Additional Dependencies`, put myo32.lib
+   * This is because, `matplotpp` requires x86 platform. If you don't use myo32 and stay with x64, you will probably get an error `C1905 front end and back end not compatible (must target same processor)`
 
-* Make sure that you have included the path to `matplotpp` libraries. There are two static lib files: `MatPlot_static.lib` and `freeglut_static.lib`. Make sure you have those added to you `Additional Dependencies`, through the same steps as above.
+
+3. Make sure that you have included the path to `matplotpp` libraries. There are two static lib files: `MatPlot_static.lib` and `freeglut_static.lib`. Make sure you have those added to you `Additional Dependencies`, through the same steps as above.
+
+4. Make sure that you have the correct `Runtime Library`. Or you will probably get an error like this:
+
+* `LNK2038 mismatch detected for 'RuntimeLibrary': value 'MTd_StaticDebug' doesn't match value 'MDd_DynamicDebug' in main.obj`
+
+    * Typically, to fix this in this situation, go to `Project Properties` > `C/C++` > `Code Generation`, and change `Runtime Library` to make it **exactly the same for all files**. In the favor of `matplotpp`, you need to change it to the one ending with `MTd`. (I will edit this once I make sure exactly what it is)
+
+    * Here is a very very useful question on StackOverflow. http://stackoverflow.com/questions/14714877/crypto-mismatch-detected-for-runtimelibrary
 
 ## Initial Code:
 
