@@ -1,8 +1,8 @@
 It took me a while to figure out how to configure these two things and use them both in a MS VS project. All you need to do is the following.
 
-## Download
+### Download
 
-## Project Configuration
+### Project Configuration
 
 1. Make sure that your project is targeting x86 (Win32) platform instead of x64 platform.
   * Go to `BUILD` > `Configuration Manager`:
@@ -25,7 +25,7 @@ It took me a while to figure out how to configure these two things and use them 
 
     * Here is a very very useful question on StackOverflow. http://stackoverflow.com/questions/14714877/crypto-mismatch-detected-for-runtimelibrary
 
-## Initial Code:
+### Initial Code:
 
 * You will need both a main.cpp and Graphics.cpp to run the matplotpp library functionalities.
 
@@ -76,6 +76,7 @@ Here is a pretty enough template:
     }
 
 For Graphics.cpp, here is a very rough example that you can make your changes upon:
+* I know it may be wierd that you don't have a header file for this Graphics.cpp. But the truth is, you need to include it in your project. 
     //#include "Graphics.h"
     #include "matplotpp.h"
 
