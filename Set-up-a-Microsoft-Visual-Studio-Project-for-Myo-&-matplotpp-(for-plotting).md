@@ -75,8 +75,8 @@ Here is a pretty enough template:
 	    return 0;
     }
 
-For Graphics.cpp, here is a very rough example that you can make your changes upon:
-* I know it may be wierd that you don't have a header file for this Graphics.cpp. But the truth is, you need to include it in your project. 
+For Graphics.cpp, here is a very rough example that you can make your changes upon (I know it may be wierd that you don't have a header file for this Graphics.cpp. But the truth is, you need to include it in your project.)
+
     //#include "Graphics.h"
     #include "matplotpp.h"
 
@@ -139,7 +139,7 @@ For Graphics.cpp, here is a very rough example that you can make your changes up
 	text(0, 0.5, "text",true);
     }
 
-## Reference
+### Reference
 
 Official site: https://code.google.com/p/matplotpp/
 
