@@ -21,7 +21,7 @@ It took me a while to figure out how to configure these two things and use them 
 
 * `LNK2038 mismatch detected for 'RuntimeLibrary': value 'MTd_StaticDebug' doesn't match value 'MDd_DynamicDebug' in main.obj`
 
-    * Typically, to fix this in this situation, go to `Project Properties` > `C/C++` > `Code Generation`, and change `Runtime Library` to make it **exactly the same for all files**. In the favor of `matplotpp`, you need to change it to the one ending with `MTd`. (I will edit this once I make sure exactly what it is)
+    * Typically, to fix this in this situation, go to `Project Properties` > `C/C++` > `Code Generation`, and change `Runtime Library` to make it **exactly the same for all files**. In the favor of `matplotpp`, you need to change it to the one ending with `MTd` - `Multi-threaded Debug`
 
     * Here is a very very useful question on StackOverflow. http://stackoverflow.com/questions/14714877/crypto-mismatch-detected-for-runtimelibrary
 
